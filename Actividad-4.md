@@ -31,9 +31,9 @@ class Ui_act_4(QtWidgets.QMainWindow,Ui_act_4):
 
 La palabra reservada ```self``` significa que tomará los atributos y variables necesarias del mismo archivo de la clase.
 
-Al pulsar el botón de analizar se manda a llamar a la función ```Py Create_file``` la cual genera el archivo ```.txt``` con los datos ingresados por el usuario a través de la interfaz.
+Al pulsar el botón de analizar se manda a llamar a la función ```Create_file``` la cual genera el archivo ```.txt``` con los datos ingresados por el usuario a través de la interfaz.
 
-La función toma la información escrita por el usuario en los cuadros de texto, para definir el nombre del archivo que se creará, así como el contenido, para generar las líneas que se ingresaron se implementa un ciclo  ```Py for``` el cuál agrega un salto de línea entre cada mensaje que se escribe.
+La función toma la información escrita por el usuario en los cuadros de texto, para definir el nombre del archivo que se creará, así como el contenido, para generar las líneas que se ingresaron se implementa un ciclo  ```for``` el cuál agrega un salto de línea entre cada mensaje que se escribe.
 
 ```Py
 def Create_file(self):
@@ -48,7 +48,7 @@ def Create_file(self):
 ```
 
 Del mismo modo se llama a la función ```Analyze``` la cuál con el archivo generado previamente identifica cuantas vocales y cuantas consonantes existen en el archivo para finalmente mostrar los resultados en la ventana.
-En la función Analyze se definen dos arreglos donde contienen las vocales y las consonantes respectivamente, así como dos variables que sirven como contador para cada uno. Con un ciclo  ```Py for``` se lee carácter por  carácter del archivo y a su vez con dos  ```Py if``` identifica 
+En la función Analyze se definen dos arreglos donde contienen las vocales y las consonantes respectivamente, así como dos variables que sirven como contador para cada uno. Con un ciclo  ```for``` se lee carácter por  carácter del archivo y a su vez con  ```if``` y ```elif``` identifica si es una vocal o una consonante
 ```Py
 def Analyze(self):
         fileHandle = open(self.t_name.text(), "r")
