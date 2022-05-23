@@ -16,4 +16,17 @@ Una vez generado el archivo del diseño .ui es necesario convertirlo a un archiv
 pyuic5.exe -x n1.ui -o n2.py
 ```
 
-```C```
+Con el archivo de diseño en Python crearemos el programa que le dará la funcionalidad a la ventana, donde también se especificarán las conexiones requeridas entre ambos archivos.
+Primeramente se importa el archivo que generamos anteriormente, se crea una clase para trabajar las funciones de la ventana. La primera función inicializa las conexiones entre ambos archivos y las acciones que se recibirán para llamar a las funciones que analizarán la información y devolverán los resultados.
+
+```C
+from act_4 import *
+
+class Ui_act_4(QtWidgets.QMainWindow,Ui_act_4):
+    def __init__(self, *args, **kwargs):
+        QtWidgets.QMainWindow.__init__(self, *args, **kwargs)
+        self.setupUi(self)
+        #-------------------------
+        self.analizar.clicked.connect(self.Create_file)
+        self.analizar.clicked.connect(self.Analyze)
+```
