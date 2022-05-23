@@ -12,4 +12,5 @@ Y creó el archivo que se solicitó
 
 Código ejecutado 
 
-![archi](https://user-images.githubusercontent.com/100945720/169851440-7f0a5806-7f4c-46bb-95d5-5a34dfe14e82.png)
+![2022-05-23-134139_1920x1080_scrot](https://user-images.githubusercontent.com/100945720/169851643-15e50d65-5987-4842-a65b-75e06f02ab51.png)
+
