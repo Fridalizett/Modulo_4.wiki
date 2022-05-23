@@ -13,6 +13,7 @@ Después de llenar los espacios, el usuario podrá dar click en el botón analiz
 Para comenzar a crear la aplicación se creó el diseño de la interfaz gráfica con QTDesigner, añadiendo los objetos necesarios que se especifican para la aplicación, nombrando cada objeto para tener mayor control en el código del diseño que se generará después.
 
 Una vez generado el archivo del diseño .ui es necesario convertirlo a un archivo .py que servirá para hacer el enlace con el programa que le dará la funcionalidad. Para ello se ejecuta el siguiente comando en la consola ```pyuic5.exe -x n1.ui -o n2.py``` donde n1.ui es el nombre archivo del diseño y n2.py es el nombre del archivo que se generará.
+
 ![QT](https://user-images.githubusercontent.com/100945720/169844538-4c660d16-17e4-4f5a-8329-a5ea9ccf0b85.png)
 
 Con el archivo de diseño en Python crearemos el programa que le dará la funcionalidad a la ventana, donde también se especificarán las conexiones requeridas entre ambos archivos.
