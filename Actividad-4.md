@@ -12,6 +12,7 @@ Para comenzar a crear la aplicación se creó el diseño de la interfaz gráfica
 
 Una vez generado el archivo del diseño .ui es necesario convertirlo a un archivo .py que servirá para hacer el enlace con el programa que le dará la funcionalidad. Para ello se ejecuta el siguiente comando en la consola. Donde n1.ui es el nombre archivo del diseño y n2.py es el nombre del archivo que se generará.
 
-```Cpyuic5.exe -x n1.ui -o n2.py```
+```C
+pyuic5.exe -x n1.ui -o n2.py```
 
 ```C```
