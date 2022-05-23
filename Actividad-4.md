@@ -10,7 +10,7 @@ Después de llenar los espacios, el usuario podrá dar click en el botón analiz
 
 Para comenzar a crear la aplicación se creó el diseño de la interfaz gráfica con QTDesigner, añadiendo los objetos necesarios que se especifican para la aplicación, nombrando cada objeto para tener mayor control en el código del diseño que se generará después.
 
-Una vez generado el archivo del diseño .ui es necesario convertirlo a un archivo .py que servirá para hacer el enlace con el programa que le dará la funcionalidad. Para ello se ejecuta el siguiente comando en la consola ```pyuic5.exe -x n1.ui -o n2.py```. Donde n1.ui es el nombre archivo del diseño y n2.py es el nombre del archivo que se generará.
+Una vez generado el archivo del diseño .ui es necesario convertirlo a un archivo .py que servirá para hacer el enlace con el programa que le dará la funcionalidad. Para ello se ejecuta el siguiente comando en la consola ```pyuic5.exe -x n1.ui -o n2.py``` donde n1.ui es el nombre archivo del diseño y n2.py es el nombre del archivo que se generará.
 
 
 Con el archivo de diseño en Python crearemos el programa que le dará la funcionalidad a la ventana, donde también se especificarán las conexiones requeridas entre ambos archivos.
@@ -28,14 +28,41 @@ class Ui_act_4(QtWidgets.QMainWindow,Ui_act_4):
         self.analizar.clicked.connect(self.Analyze)
 ```
 
-La palabra reservada ```self``` significa que tomará los atributos y variables necesarias del mismo archivo de la clase 
+La palabra reservada ```self``` significa que tomará los atributos y variables necesarias del mismo archivo de la clase.
+
+Al pulsar el botón de analizar se manda a llamar a la función ```Py Create_file``` la cual genera el archivo ```.txt``` con los datos ingresados por el usuario a través de la interfaz.
 
 ```Py
-
-
+def Create_file(self):
+    
+        line="\n"
+        texto =  self.t_texto.text() + line
+        f=open(self.t_name.text(), 'w')
+        for i in range(int(self.t_line.text())):
+            x = texto
+            f.write(x)
+        f.close()
 ```
 
+Del mismo modo se llama a la función ```Analyze``` la cuál con el archivo generado previamente identifica cuantas vocales y cuantas consonantes existen en el archivo para finalmente mostrar los resultados en la ventana.
 ```Py
+def Analyze(self):
+        fileHandle = open(self.t_name.text(), "r")
+        tot = 0
+        cant=0
+        vocales = ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U']
+        consonantes =[ 'B', 'C', 'D', 'F', 'G', 'H', 'J', 'K', 'L', 'M', 'N', 'Ñ', 'P', 'Q', 'R', 'S', 'T', 'V', 'W', 'X', 'Y','Z', 'b','c', 'd', 'f', 'g' ,'h' ,'j' ,'k' ,'l' ,'m' ,'n' ,'ñ','p' ,'q' ,'r' ,'s' ,'t' ,'v' ,'w' ,'x' ,'y' ,'z' ]
+        
+        for char in fileHandle.read():
+            if char in vocales:
+                tot = tot+1
+            elif char in consonantes:
+                cant=cant+1
+    
+        fileHandle.close()
+ 
+        self.t_nvocales.setText(str(tot))
+        self.t_nconsonantes.setText(str(cant))
 ```
 
 ```Py
