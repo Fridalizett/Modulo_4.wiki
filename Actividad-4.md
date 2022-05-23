@@ -48,7 +48,7 @@ def Create_file(self):
 ```
 
 Del mismo modo se llama a la función ```Analyze``` la cuál con el archivo generado previamente identifica cuantas vocales y cuantas consonantes existen en el archivo para finalmente mostrar los resultados en la ventana.
-En la función Analyze se definen dos arreglos donde contienen las vocales y las consonantes respectivamente, así como dos variables que sirven como contador para cada uno. Con un ciclo  ```for``` se lee carácter por  carácter del archivo y a su vez con  ```if``` y ```elif``` identifica si es una vocal o una consonante
+En la función Analyze se definen dos arreglos donde contienen las vocales y las consonantes respectivamente, así como dos variables que sirven como contador para cada uno. Con un ciclo  ```for``` se lee carácter por  carácter del archivo y a su vez con  ```if``` y ```elif``` identifica si es una vocal o una consonante y suma uno al contador para obtener el total de cada una.
 ```Py
 def Analyze(self):
         fileHandle = open(self.t_name.text(), "r")
