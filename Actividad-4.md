@@ -6,4 +6,12 @@ La actividad realizada consiste en crear aplicación que permita interactuar con
 
 El usuario deberá llenar el espacio, con el nombre del archivo que se va a crear, el texto que se va a escribir en el archivo y el número de veces que se van a escribir el texto indicado en el archivo.
 
-Después de llenar los espacios, el usuario podrá dar click en el botón analizar y el programa entregará como resultado el número de vocales y consonantes que contiene el archivo creado
+Después de llenar los espacios, el usuario podrá dar click en el botón analizar y el programa entregará como resultado el número de vocales y consonantes que contiene el archivo creado.
+
+Para comenzar a crear la aplicación se creó el diseño de la interfaz gráfica con QTDesigner, añadiendo los objetos necesarios que se especifican para la aplicación, nombrando cada objeto para tener mayor control en el código del diseño que se generará después.
+
+Una vez generado el archivo del diseño .ui es necesario convertirlo a un archivo .py que servirá para hacer el enlace con el programa que le dará la funcionalidad. Para ello se ejecuta el siguiente comando en la consola. Donde n1.ui es el nombre archivo del diseño y n2.py es el nombre del archivo que se generará.
+
+´´´Cpyuic5.exe -x n1.ui -o n2.py´´´
+
+´´´C´´´
