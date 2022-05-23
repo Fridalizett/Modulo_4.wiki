@@ -64,6 +64,12 @@ def Analyze(self):
         self.t_nvocales.setText(str(tot))
         self.t_nconsonantes.setText(str(cant))
 ```
+Por último se finaliza el programa principal
 
 ```Py
+if __name__ == "__main__":
+    app = QtWidgets.QApplication([])
+    window = Ui_act_4()
+    window.show()
+    app.exec_()
 ```
